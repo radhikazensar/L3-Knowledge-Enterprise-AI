@@ -1,0 +1,28 @@
+[project]
+name = "ai-l3-final-project-knowledge-assistant"
+version = "0.1.0"
+description = "Enterprise Knowledge Assistant - a beginner RAG project using LangGraph, Chroma, MCP and Ollama"
+readme = "README.md"
+
+# Python 3.10 or newer is enough for this project.
+# (It used to say ">=3.13", which blocked installation on Python 3.11.)
+requires-python = ">=3.10"
+
+dependencies = [
+    "chromadb>=1.0",
+    "datasets>=2.0",
+    "fastmcp<2.12",
+    "grandalf",
+    "langchain>=0.3,<1.0",
+    "langchain-chroma>=0.1,<1.0",
+    "langchain-community>=0.3,<0.4",
+    "langchain-core>=0.3,<1.0",
+    "langchain-ollama>=0.2,<1.0",
+    "langchain-text-splitters>=0.3,<1.0",
+    "langgraph>=0.2,<1.0",
+    "langsmith",
+    "pypdf>=4.0",
+    "ragas>=0.3,<0.4",
+    "streamlit",
+    "typing-extensions>=4.0",
+]
