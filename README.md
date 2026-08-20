@@ -130,38 +130,36 @@ The run prints four sections in this order:
 3. Final output - the question and the answer
 4. RAGAS evaluation - the scores and their interpretation
 
-============================================================
+
+
 ENTERPRISE KNOWLEDGE ASSISTANT
-============================================================
+
 LangSmith tracing is ON (project: enterprise-knowledge-assistant)
 
-===== BUILDING VECTOR STORE =====
+BUILDING VECTOR STORE 
 34 chunks indexed
 
-============================================================
 GRAPH EXECUTION
-============================================================
 
-===== INPUT GUARDRAIL =====
+
+INPUT GUARDRAIL
 Question allowed
 
-===== RETRIEVER AGENT =====
+RETRIEVER AGENT
 MCP found 1 file(s): ['Claude_Certified_Architect_-_Foundations_-_Exam_Guide.pdf']
 Retrieved 4 chunks
 
-===== RESPONSE AGENT =====
+RESPONSE AGENT
 Answer written
 
-===== OUTPUT GUARDRAIL =====
+OUTPUT GUARDRAIL
 Answer is clean
 
-===== EVALUATOR AGENT =====
+EVALUATOR AGENT
 Running RAGAS. This takes a while on a local model...
 Scoring finished
 
-============================================================
 FINAL OUTPUT
-============================================================
 
 QUESTION:
 What certification information is available?
@@ -169,19 +167,17 @@ What certification information is available?
 ANSWER:
 The Claude Certification Program Exam guide provides ...
 
-============================================================
 RAGAS EVALUATION
-============================================================
 
 Faithfulness    : 1.00
 Answer Relevancy: 0.93
 
 Interpretation:
-Faithfulness is 0.86 (good) - this is how much of the answer is
+Faithfulness is 1.00 (good) - this is how much of the answer is
 actually supported by the retrieved context.
-Answer Relevancy is 0.91 (good) - this is how well the answer
+Answer Relevancy is 0.93 (good) - this is how well the answer
 addresses the question.
-```
+
 
 The full node-by-node trace, with every input and output, is in the
 LangSmith dashboard
